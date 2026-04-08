@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+<a href="login.html">Login</a>
+<a href="admin.html">Admin</a>
+</nav>
+
+<h2>Login Page</h2>
+
+<input type="text" id="username" placeholder="Enter Username"><br>
+<input type="password" id="password" placeholder="Enter Password"><br>
+<button onclick="login()">Login</button>
+
+<script>
+function login() {
+    const user = document.getElementById("username").value;
+    const pass = document.getElementById("password").value;
+
+    if(user === "admin" && pass === "1234") {
+        alert("Login successful");
+        window.location.href = "admin.html";
+    } else {
+        alert("Invalid credentials");
+    }
+}
+</script>
+
+</body>
+</html>
